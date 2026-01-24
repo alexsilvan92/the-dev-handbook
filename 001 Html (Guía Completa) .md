@@ -1,3 +1,7 @@
+# Html (Guía Completa)
+
+Última edición: 9 de noviembre de 2025 2:00
+
 # 🌐 Guía Completa de HTML
 
 ## 📖 ¿Qué es HTML?
@@ -21,23 +25,29 @@
 
 ## 🎯 Conceptos Fundamentales
 
-> **Etiqueta (Tag)**
-> Marca que define un elemento HTML, escrita entre `< >`
+> Etiqueta (Tag)
+Marca que define un elemento HTML, escrita entre < >
+> 
 
-> **Elemento**
-> Conjunto formado por etiqueta de apertura, contenido y etiqueta de cierre
+> Elemento
+Conjunto formado por etiqueta de apertura, contenido y etiqueta de cierre
+> 
 
-> **Atributo**
-> Información adicional sobre un elemento (ej: `class`, `id`, `src`)
+> Atributo
+Información adicional sobre un elemento (ej: class, id, src)
+> 
 
-> **Anidamiento**
-> Elementos contenidos dentro de otros elementos
+> Anidamiento
+Elementos contenidos dentro de otros elementos
+> 
 
-> **Semántica**
-> Uso de etiquetas que describen el significado del contenido
+> Semántica
+Uso de etiquetas que describen el significado del contenido
+> 
 
-> **DOM**
-> Document Object Model - Estructura en árbol del documento HTML
+> DOM
+Document Object Model - Estructura en árbol del documento HTML
+> 
 
 ---
 
@@ -56,10 +66,11 @@
 <body>
     <!-- Contenido visible de la página -->
     <h1>Hola Mundo</h1>
-    
+
     <script src="script.js"></script>
 </body>
 </html>
+
 ```
 
 ### Explicación de la estructura
@@ -74,6 +85,7 @@
 <body>                       <!-- Contenido visible -->
 </body>
 </html>
+
 ```
 
 ---
@@ -89,9 +101,11 @@
 <h4>Encabezado nivel 4</h4>
 <h5>Encabezado nivel 5</h5>
 <h6>Encabezado nivel 6</h6>  <!-- Menos importante -->
+
 ```
 
-> ⚠️ **Importante:** Usar solo un `<h1>` por página para SEO
+> ⚠️ Importante: Usar solo un <h1> por página para SEO
+> 
 
 ### Párrafos y texto
 
@@ -117,6 +131,7 @@
 </blockquote>
 
 <q>Cita corta inline</q>
+
 ```
 
 ### Formato de texto
@@ -152,6 +167,7 @@ E=mc<sup>2</sup>
 
 <!-- Abreviatura -->
 <abbr title="HyperText Markup Language">HTML</abbr>
+
 ```
 
 ---
@@ -183,12 +199,13 @@ E=mc<sup>2</sup>
 <a href="../carpeta/pagina.html">Carpeta superior</a>
 
 <!-- Atributos adicionales -->
-<a href="https://ejemplo.com" 
-   target="_blank" 
+<a href="https://ejemplo.com"
+   target="_blank"
    rel="noopener noreferrer"
    title="Descripción del enlace">
    Enlace seguro
 </a>
+
 ```
 
 ### Valores de target
@@ -198,6 +215,7 @@ target="_self"     <!-- Misma ventana (por defecto) -->
 target="_blank"    <!-- Nueva ventana/pestaña -->
 target="_parent"   <!-- Marco padre -->
 target="_top"      <!-- Ventana completa -->
+
 ```
 
 ---
@@ -209,13 +227,13 @@ target="_top"      <!-- Ventana completa -->
 <img src="imagen.jpg" alt="Descripción de la imagen">
 
 <!-- Imagen con dimensiones -->
-<img src="imagen.jpg" 
-     alt="Descripción" 
-     width="300" 
+<img src="imagen.jpg"
+     alt="Descripción"
+     width="300"
      height="200">
 
 <!-- Imagen responsiva -->
-<img src="imagen.jpg" 
+<img src="imagen.jpg"
      alt="Descripción"
      style="max-width: 100%; height: auto;">
 
@@ -239,12 +257,13 @@ target="_top"      <!-- Ventana completa -->
     <img src="imagen.jpg" alt="Descripción">
     <figcaption>Pie de foto</figcaption>
 </figure>
+
 ```
 
 ### Formatos de imagen recomendados
 
 | Formato | Uso |
-|---------|-----|
+| --- | --- |
 | **JPG/JPEG** | Fotografías, imágenes con muchos colores |
 | **PNG** | Imágenes con transparencia, logos |
 | **SVG** | Gráficos vectoriales, iconos |
@@ -263,6 +282,7 @@ target="_top"      <!-- Ventana completa -->
     <li>Elemento 2</li>
     <li>Elemento 3</li>
 </ul>
+
 ```
 
 ### Lista ordenada
@@ -285,6 +305,7 @@ target="_top"      <!-- Ventana completa -->
 <ol type="I">            <!-- I, II, III -->
 <ol type="i">            <!-- i, ii, iii -->
 <ol type="1">            <!-- 1, 2, 3 (por defecto) -->
+
 ```
 
 ### Lista de definiciones
@@ -293,13 +314,14 @@ target="_top"      <!-- Ventana completa -->
 <dl>
     <dt>HTML</dt>
     <dd>Lenguaje de marcado de hipertexto</dd>
-    
+
     <dt>CSS</dt>
     <dd>Hojas de estilo en cascada</dd>
-    
+
     <dt>JavaScript</dt>
     <dd>Lenguaje de programación web</dd>
 </dl>
+
 ```
 
 ### Listas anidadas
@@ -314,6 +336,7 @@ target="_top"      <!-- Ventana completa -->
     </li>
     <li>Elemento 2</li>
 </ul>
+
 ```
 
 ---
@@ -349,6 +372,7 @@ target="_top"      <!-- Ventana completa -->
         </tr>
     </tfoot>
 </table>
+
 ```
 
 ### Tabla con atributos
@@ -375,6 +399,7 @@ target="_top"      <!-- Ventana completa -->
         <td>Dato</td>
     </tr>
 </table>
+
 ```
 
 ---
@@ -385,15 +410,16 @@ target="_top"      <!-- Ventana completa -->
 
 ```html
 <form action="/procesar" method="POST">
-    
+
     <!-- Input de texto -->
     <label for="nombre">Nombre:</label>
     <input type="text" id="nombre" name="nombre" required>
-    
+
     <!-- Botón de envío -->
     <button type="submit">Enviar</button>
-    
+
 </form>
+
 ```
 
 ### Tipos de input
@@ -452,6 +478,7 @@ target="_top"      <!-- Ventana completa -->
 
 <!-- Hidden -->
 <input type="hidden" name="id-usuario" value="12345">
+
 ```
 
 ### Textarea
@@ -461,6 +488,7 @@ target="_top"      <!-- Ventana completa -->
 <textarea id="mensaje" name="mensaje" rows="5" cols="30">
 Texto por defecto
 </textarea>
+
 ```
 
 ### Select (desplegable)
@@ -501,6 +529,7 @@ Texto por defecto
         <option value="ar">Argentina</option>
     </optgroup>
 </select>
+
 ```
 
 ### Botones
@@ -517,6 +546,7 @@ Texto por defecto
 <!-- Botón normal -->
 <button type="button">Click</button>
 <input type="button" value="Click">
+
 ```
 
 ### Fieldset y Legend
@@ -525,24 +555,25 @@ Texto por defecto
 <form>
     <fieldset>
         <legend>Información Personal</legend>
-        
+
         <label for="nombre">Nombre:</label>
         <input type="text" id="nombre" name="nombre">
-        
+
         <label for="edad">Edad:</label>
         <input type="number" id="edad" name="edad">
     </fieldset>
-    
+
     <fieldset>
         <legend>Contacto</legend>
-        
+
         <label for="email">Email:</label>
         <input type="email" id="email" name="email">
-        
+
         <label for="telefono">Teléfono:</label>
         <input type="tel" id="telefono" name="telefono">
     </fieldset>
 </form>
+
 ```
 
 ### Atributos de validación
@@ -575,6 +606,7 @@ Texto por defecto
 <!-- Autocomplete -->
 <input type="text" name="nombre" autocomplete="name">
 <input type="email" name="email" autocomplete="email">
+
 ```
 
 ### Datalist
@@ -588,6 +620,7 @@ Texto por defecto
     <option value="Safari">
     <option value="Edge">
 </datalist>
+
 ```
 
 ---
@@ -612,6 +645,7 @@ Texto por defecto
 <!-- Video con poster -->
 <video src="video.mp4" controls poster="miniatura.jpg">
 </video>
+
 ```
 
 ### Audio
@@ -628,6 +662,7 @@ Texto por defecto
     <source src="audio.ogg" type="audio/ogg">
     Tu navegador no soporta audio.
 </audio>
+
 ```
 
 ### Iframe
@@ -638,20 +673,21 @@ Texto por defecto
 </iframe>
 
 <!-- YouTube -->
-<iframe width="560" height="315" 
-        src="https://www.youtube.com/embed/VIDEO_ID" 
-        frameborder="0" 
-        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+<iframe width="560" height="315"
+        src="https://www.youtube.com/embed/VIDEO_ID"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
         allowfullscreen>
 </iframe>
 
 <!-- Google Maps -->
-<iframe src="https://www.google.com/maps/embed?pb=..." 
-        width="600" height="450" 
-        style="border:0;" 
-        allowfullscreen="" 
+<iframe src="https://www.google.com/maps/embed?pb=..."
+        width="600" height="450"
+        style="border:0;"
+        allowfullscreen=""
         loading="lazy">
 </iframe>
+
 ```
 
 ---
@@ -683,13 +719,13 @@ Texto por defecto
             <p>Autor: Juan Pérez</p>
         </footer>
     </article>
-    
+
     <!-- Section -->
     <section>
         <h2>Sección de la página</h2>
         <p>Contenido de la sección...</p>
     </section>
-    
+
     <!-- Aside -->
     <aside>
         <h3>Contenido relacionado</h3>
@@ -701,12 +737,13 @@ Texto por defecto
 <footer>
     <p>&copy; 2024 Mi Sitio Web. Todos los derechos reservados.</p>
 </footer>
+
 ```
 
 ### Diferencias entre elementos semánticos
 
 | Elemento | Uso |
-|----------|-----|
+| --- | --- |
 | `<header>` | Encabezado de página o sección |
 | `<nav>` | Navegación principal |
 | `<main>` | Contenido principal (único por página) |
@@ -727,9 +764,11 @@ Texto por defecto
 
 <!-- Span - Contenedor inline -->
 <p>Este es un <span class="destacado">texto destacado</span> en el párrafo.</p>
+
 ```
 
-> 💡 **Tip:** Usa elementos semánticos (`<header>`, `<nav>`, `<section>`, etc.) en lugar de `<div>` siempre que sea posible
+> 💡 Tip: Usa elementos semánticos (<header>, <nav>, <section>, etc.) en lugar de <div> siempre que sea posible
+> 
 
 ---
 
@@ -768,6 +807,7 @@ Texto por defecto
 <!-- Tabindex (orden de tabulación) -->
 <input type="text" tabindex="1">
 <input type="text" tabindex="2">
+
 ```
 
 ---
@@ -812,6 +852,7 @@ Texto por defecto
 &spades; <!-- ♠ -->
 &clubs;  <!-- ♣ -->
 &diams;  <!-- ♦ -->
+
 ```
 
 ---
@@ -822,40 +863,41 @@ Texto por defecto
 <head>
     <!-- Charset -->
     <meta charset="UTF-8">
-    
+
     <!-- Viewport (responsive) -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
+
     <!-- Descripción (SEO) -->
     <meta name="description" content="Descripción de la página para buscadores">
-    
+
     <!-- Keywords (menos importante ahora) -->
     <meta name="keywords" content="html, web, desarrollo">
-    
+
     <!-- Autor -->
     <meta name="author" content="Tu Nombre">
-    
+
     <!-- Robots (indexación) -->
     <meta name="robots" content="index, follow">
-    
+
     <!-- Refresh/Redirect -->
     <meta http-equiv="refresh" content="5;url=https://ejemplo.com">
-    
+
     <!-- Open Graph (redes sociales) -->
     <meta property="og:title" content="Título">
     <meta property="og:description" content="Descripción">
     <meta property="og:image" content="imagen.jpg">
     <meta property="og:url" content="https://ejemplo.com">
-    
+
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Título">
     <meta name="twitter:description" content="Descripción">
-    
+
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="favicon.png">
     <link rel="apple-touch-icon" href="apple-touch-icon.png">
 </head>
+
 ```
 
 ---
@@ -868,29 +910,30 @@ Texto por defecto
 <head>
     <!-- CSS externo -->
     <link rel="stylesheet" href="estilos.css">
-    
+
     <!-- CSS interno -->
     <style>
         body {
             background-color: #f0f0f0;
         }
     </style>
-    
+
     <!-- JavaScript en head (con defer) -->
     <script src="script.js" defer></script>
 </head>
 <body>
     <h1>Mi Página</h1>
-    
+
     <!-- JavaScript antes de cerrar body -->
     <script src="script.js"></script>
-    
+
     <!-- JavaScript inline -->
     <script>
         console.log('Hola desde HTML');
     </script>
 </body>
 </html>
+
 ```
 
 ### Diferencia entre defer y async
@@ -904,6 +947,7 @@ Texto por defecto
 
 <!-- Sin atributo: Bloquea el HTML hasta cargar y ejecutar -->
 <script src="script.js"></script>
+
 ```
 
 ---
@@ -938,6 +982,7 @@ Texto por defecto
 <div aria-labelledby="titulo-seccion">
     <!-- contenido -->
 </div>
+
 ```
 
 ### Buenas prácticas de accesibilidad
@@ -963,6 +1008,7 @@ Texto por defecto
 <!-- ✅ Contraste de colores adecuado -->
 <!-- ✅ Navegación por teclado -->
 <!-- ✅ Texto alternativo para contenido no textual -->
+
 ```
 
 ---
@@ -985,6 +1031,7 @@ localStorage.removeItem('nombre');
 // Limpiar todo
 localStorage.clear();
 </script>
+
 ```
 
 ### Geolocation
@@ -998,6 +1045,7 @@ if (navigator.geolocation) {
     });
 }
 </script>
+
 ```
 
 ### Canvas
@@ -1018,6 +1066,7 @@ ctx.beginPath();
 ctx.arc(200, 150, 50, 0, 2 * Math.PI);
 ctx.fill();
 </script>
+
 ```
 
 ---
@@ -1047,18 +1096,18 @@ ctx.fill();
             <a href="#contacto">Contacto</a>
         </nav>
     </header>
-    
+
     <main>
         <section id="inicio">
             <h1>Bienvenido</h1>
             <p>Contenido principal</p>
         </section>
-        
+
         <section id="acerca">
             <h2>Acerca de</h2>
             <p>Información sobre el sitio</p>
         </section>
-        
+
         <section id="contacto">
             <h2>Contacto</h2>
             <form>
@@ -1067,14 +1116,15 @@ ctx.fill();
             </form>
         </section>
     </main>
-    
+
     <footer>
         <p>&copy; 2024 Tu Sitio. Todos los derechos reservados.</p>
     </footer>
-    
+
     <script src="js/script.js"></script>
 </body>
 </html>
+
 ```
 
 ### Landing Page
@@ -1095,7 +1145,7 @@ ctx.fill();
         <p>Subtítulo o descripción breve</p>
         <button>Llamada a la acción</button>
     </section>
-    
+
     <!-- Features -->
     <section class="features">
         <h2>Características</h2>
@@ -1114,7 +1164,7 @@ ctx.fill();
             </article>
         </div>
     </section>
-    
+
     <!-- Testimonials -->
     <section class="testimonials">
         <h2>Lo que dicen nuestros clientes</h2>
@@ -1123,18 +1173,19 @@ ctx.fill();
             <footer>- Cliente Satisfecho</footer>
         </blockquote>
     </section>
-    
+
     <!-- CTA Final -->
     <section class="cta">
         <h2>¿Listo para empezar?</h2>
         <button>Comienza ahora</button>
     </section>
-    
+
     <footer>
         <p>&copy; 2024 Tu Empresa</p>
     </footer>
 </body>
 </html>
+
 ```
 
 ### Blog Post
@@ -1156,7 +1207,7 @@ ctx.fill();
             <a href="/about">Acerca</a>
         </nav>
     </header>
-    
+
     <main>
         <article>
             <header>
@@ -1167,35 +1218,35 @@ ctx.fill();
                 </p>
                 <img src="featured-image.jpg" alt="Imagen destacada">
             </header>
-            
+
             <section>
                 <h2>Introducción</h2>
                 <p>Contenido del artículo...</p>
             </section>
-            
+
             <section>
                 <h2>Desarrollo</h2>
                 <p>Más contenido...</p>
-                
+
                 <figure>
                     <img src="imagen.jpg" alt="Descripción">
                     <figcaption>Pie de imagen</figcaption>
                 </figure>
             </section>
-            
+
             <section>
                 <h2>Conclusión</h2>
                 <p>Conclusiones del artículo...</p>
             </section>
-            
+
             <footer>
-                <p>Tags: 
+                <p>Tags:
                     <a href="/tag/html">#HTML</a>
                     <a href="/tag/web">#Web</a>
                 </p>
             </footer>
         </article>
-        
+
         <aside>
             <h3>Artículos relacionados</h3>
             <ul>
@@ -1204,12 +1255,13 @@ ctx.fill();
             </ul>
         </aside>
     </main>
-    
+
     <footer>
         <p>&copy; 2024 Mi Blog</p>
     </footer>
 </body>
 </html>
+
 ```
 
 ---
@@ -1244,6 +1296,7 @@ ctx.fill();
 <!-- ❌ No saltar niveles -->
 <h1>Título</h1>
   <h3>Mal - saltó h2</h3>
+
 ```
 
 ### Accesibilidad
@@ -1262,6 +1315,7 @@ ctx.fill();
 <!-- ✅ Contraste adecuado de colores -->
 <!-- ✅ Navegación por teclado -->
 <!-- ✅ ARIA cuando sea necesario -->
+
 ```
 
 ### Performance
@@ -1279,6 +1333,7 @@ ctx.fill();
 <!-- ✅ Minificar HTML en producción -->
 <!-- ✅ Comprimir imágenes -->
 <!-- ✅ Usar formatos modernos (WebP) -->
+
 ```
 
 ### SEO
@@ -1306,6 +1361,7 @@ ctx.fill();
 <!-- ✅ URLs amigables -->
 <!-- ✅ Títulos descriptivos -->
 <!-- ✅ Contenido de calidad -->
+
 ```
 
 ---
@@ -1319,6 +1375,7 @@ ctx.fill();
 2. HTML Validator (extensión de navegador)
 3. Herramientas de desarrollo del navegador
 4. Linters en tu editor de código
+
 ```
 
 ### Errores comunes
@@ -1349,6 +1406,7 @@ ctx.fill();
 <!-- ✅ IDs únicos -->
 <div id="box1"></div>
 <div id="box2"></div>
+
 ```
 
 ---
@@ -1368,13 +1426,14 @@ Funciones útiles:
 - Console para errores
 - Network para recursos
 - Lighthouse para auditorías
+
 ```
 
 ### Técnicas de debugging
 
 ```html
 <!-- Comentar secciones para aislar problemas -->
-<!-- 
+<!--
 <div>
     Sección problemática
 </div>
@@ -1389,6 +1448,7 @@ Funciones útiles:
 <script>
     console.log('Página cargada');
 </script>
+
 ```
 
 ---
@@ -1435,6 +1495,7 @@ Funciones útiles:
         <p>Contenido</p>
     </div>
 </template>
+
 ```
 
 ---
@@ -1481,7 +1542,7 @@ div#identificador
 
 <!-- Múltiples elementos -->
 ul>li*3
-<!-- 
+<!--
 <ul>
     <li></li>
     <li></li>
@@ -1491,7 +1552,7 @@ ul>li*3
 
 <!-- Elementos hermanos -->
 header+main+footer
-<!-- 
+<!--
 <header></header>
 <main></main>
 <footer></footer>
@@ -1507,7 +1568,7 @@ p{Hola mundo}
 
 <!-- Combinación completa -->
 nav>ul>li.item*3>a{Link $}
-<!-- 
+<!--
 <nav>
     <ul>
         <li class="item"><a href="">Link 1</a></li>
@@ -1520,6 +1581,7 @@ nav>ul>li.item*3>a{Link $}
 <!-- Plantilla HTML5 -->
 !
 <!-- Genera estructura HTML5 completa -->
+
 ```
 
 ---
@@ -1551,6 +1613,7 @@ mi-proyecto/
 │   └── icons/
 │
 └── README.md
+
 ```
 
 ### Comentarios útiles
@@ -1570,9 +1633,9 @@ mi-proyecto/
     <section class="hero">
         <!-- ... -->
     </section>
-    
+
     <!-- TODO: Añadir sección de testimonios -->
-    
+
     <!-- FIXME: El formulario no valida correctamente -->
 </main>
 
@@ -1580,6 +1643,7 @@ mi-proyecto/
 <footer>
     <!-- ... -->
 </footer>
+
 ```
 
 ### Nomenclatura consistente
@@ -1596,6 +1660,7 @@ mi-proyecto/
 <!-- ❌ Evitar nombres genéricos o crípticos -->
 <div class="div1"></div>
 <button class="btn2"></button>
+
 ```
 
 ---
@@ -1628,6 +1693,7 @@ Para practicar HTML:
 <!-- ✅ Verificar ruta correcta -->
 <img src="./img/imagen.jpg" alt="Descripción">
 <img src="../img/imagen.jpg" alt="Descripción">
+
 ```
 
 ### Problema: Formulario no envía datos
@@ -1644,6 +1710,7 @@ Para practicar HTML:
     <input type="text" id="nombre" name="nombre">
     <button type="submit">Enviar</button>
 </form>
+
 ```
 
 ### Problema: Enlace no funciona
@@ -1657,6 +1724,7 @@ Para practicar HTML:
 
 <!-- O para enlaces internos -->
 <a href="./pagina.html">Enlace interno</a>
+
 ```
 
 ### Problema: Video no se reproduce
@@ -1671,6 +1739,7 @@ Para practicar HTML:
     <source src="video.webm" type="video/webm">
     Tu navegador no soporta video.
 </video>
+
 ```
 
 ---
@@ -1720,12 +1789,16 @@ Una vez domines HTML, explora:
 
 Has completado la guía completa de HTML. Recuerda:
 
-> 💡 **HTML es la base de todo:** Dominar HTML es esencial para cualquier desarrollador web. Un HTML bien estructurado hace que CSS y JavaScript sean mucho más fáciles de implementar.
+> 💡 HTML es la base de todo: Dominar HTML es esencial para cualquier desarrollador web. Un HTML bien estructurado hace que CSS y JavaScript sean mucho más fáciles de implementar.
+> 
 
-> 🏗️ **La semántica importa:** Usa las etiquetas correctas para el contenido correcto. No solo ayuda a los buscadores y lectores de pantalla, sino que hace tu código más mantenible.
+> 🏗️ La semántica importa: Usa las etiquetas correctas para el contenido correcto. No solo ayuda a los buscadores y lectores de pantalla, sino que hace tu código más mantenible.
+> 
 
-> ♿ **Piensa en accesibilidad desde el inicio:** No es algo que se añade al final. Un web accesible es mejor para todos.
+> ♿ Piensa en accesibilidad desde el inicio: No es algo que se añade al final. Un web accesible es mejor para todos.
+> 
 
-> 📚 **Nunca dejes de aprender:** HTML evoluciona constantemente. Mantente actualizado con las nuevas características y mejores prácticas.
+> 📚 Nunca dejes de aprender: HTML evoluciona constantemente. Mantente actualizado con las nuevas características y mejores prácticas.
+> 
 
 ¡Ahora ve y construye cosas increíbles! 🌐✨

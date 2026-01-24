@@ -1,3 +1,7 @@
+# CSS (Guía Completa)
+
+Última edición: 9 de noviembre de 2025 1:54
+
 # 🎨 Guía Completa de CSS
 
 ## 📖 ¿Qué es CSS?
@@ -21,23 +25,29 @@
 
 ## 🎯 Conceptos Fundamentales
 
-> **Selector**
-> Identifica qué elementos HTML recibirán los estilos
+> Selector
+Identifica qué elementos HTML recibirán los estilos
+> 
 
-> **Propiedad**
-> La característica que quieres cambiar (color, tamaño, etc.)
+> Propiedad
+La característica que quieres cambiar (color, tamaño, etc.)
+> 
 
-> **Valor**
-> El ajuste específico para esa propiedad
+> Valor
+El ajuste específico para esa propiedad
+> 
 
-> **Cascada**
-> Sistema de prioridad cuando múltiples reglas afectan al mismo elemento
+> Cascada
+Sistema de prioridad cuando múltiples reglas afectan al mismo elemento
+> 
 
-> **Especificidad**
-> Peso que determina qué estilo se aplica cuando hay conflictos
+> Especificidad
+Peso que determina qué estilo se aplica cuando hay conflictos
+> 
 
-> **Box Model**
-> Modelo que describe cómo se calculan las dimensiones de un elemento
+> Box Model
+Modelo que describe cómo se calculan las dimensiones de un elemento
+> 
 
 ---
 
@@ -55,6 +65,7 @@ h1 {
     font-size: 24px;
     text-align: center;
 }
+
 ```
 
 ---
@@ -67,6 +78,7 @@ h1 {
 <head>
     <link rel="stylesheet" href="estilos.css">
 </head>
+
 ```
 
 ```css
@@ -74,6 +86,7 @@ h1 {
 body {
     background-color: white;
 }
+
 ```
 
 ### 2. CSS Interno
@@ -86,12 +99,14 @@ body {
         }
     </style>
 </head>
+
 ```
 
 ### 3. CSS Inline (Evitar)
 
 ```html
 <p style="color: red; font-size: 16px;">Texto</p>
+
 ```
 
 ---
@@ -126,6 +141,7 @@ p {
 [type="text"] {
     border: 1px solid gray;
 }
+
 ```
 
 ### Selectores combinados
@@ -155,6 +171,7 @@ h2 ~ p {
 h1, h2, h3 {
     font-family: Arial;
 }
+
 ```
 
 ### Pseudo-clases
@@ -178,6 +195,7 @@ li:nth-child(odd) { background: #f0f0f0; }
 li:nth-child(even) { background: white; }
 li:nth-child(3) { color: red; }
 p:not(.especial) { color: gray; }
+
 ```
 
 ### Pseudo-elementos
@@ -209,6 +227,7 @@ p::first-line {
     background: yellow;
     color: black;
 }
+
 ```
 
 ---
@@ -241,6 +260,7 @@ color: hsl(0, 100%, 50%);     /* Rojo */
 
 /* HSLA (con transparencia) */
 color: hsla(0, 100%, 50%, 0.5);
+
 ```
 
 ### Propiedades de color
@@ -257,6 +277,7 @@ border-color: blue;
 
 /* Opacidad general */
 opacity: 0.8;
+
 ```
 
 ---
@@ -273,6 +294,7 @@ width: 300px;
 width: 2cm;
 width: 1in;
 width: 10mm;
+
 ```
 
 ### Unidades relativas
@@ -296,6 +318,7 @@ font-size: 5vh;      /* 5% del alto de la ventana */
 /* vmin y vmax */
 width: 50vmin;       /* 50% de la dimensión más pequeña */
 width: 50vmax;       /* 50% de la dimensión más grande */
+
 ```
 
 ---
@@ -308,7 +331,7 @@ width: 50vmax;       /* 50% de la dimensión más grande */
     /* Contenido */
     width: 200px;
     height: 100px;
-    
+
     /* Relleno interno */
     padding: 20px;
     padding-top: 10px;
@@ -317,14 +340,14 @@ width: 50vmax;       /* 50% de la dimensión más grande */
     padding-left: 15px;
     padding: 10px 15px;           /* vertical | horizontal */
     padding: 10px 15px 20px 25px; /* top | right | bottom | left */
-    
+
     /* Borde */
     border: 2px solid black;
     border-width: 2px;
     border-style: solid;
     border-color: black;
     border-radius: 10px;
-    
+
     /* Margen externo */
     margin: 20px;
     margin: 10px 20px;            /* vertical | horizontal */
@@ -335,6 +358,7 @@ width: 50vmax;       /* 50% de la dimensión más grande */
 * {
     box-sizing: border-box;  /* width incluye padding y border */
 }
+
 ```
 
 ### Tipos de border-style
@@ -349,6 +373,7 @@ border-style: ridge;    /* Efecto 3D inverso */
 border-style: inset;    /* Hundido */
 border-style: outset;   /* Elevado */
 border-style: none;     /* Sin borde */
+
 ```
 
 ---
@@ -375,6 +400,7 @@ display: flex;
 
 /* Grid - Sistema de cuadrícula */
 display: grid;
+
 ```
 
 ### Position
@@ -401,6 +427,7 @@ right: 20px;
 /* Sticky - Combinación de relative y fixed */
 position: sticky;
 top: 0;
+
 ```
 
 ### Z-index
@@ -411,6 +438,7 @@ z-index: 1;
 z-index: 10;
 z-index: 999;
 z-index: -1;  /* Detrás */
+
 ```
 
 ---
@@ -421,17 +449,17 @@ z-index: -1;  /* Detrás */
 /* Contenedor flex */
 .container {
     display: flex;
-    
+
     /* Dirección */
     flex-direction: row;          /* → (por defecto) */
     flex-direction: row-reverse;  /* ← */
     flex-direction: column;       /* ↓ */
     flex-direction: column-reverse; /* ↑ */
-    
+
     /* Ajuste de línea */
     flex-wrap: nowrap;   /* No ajustar (por defecto) */
     flex-wrap: wrap;     /* Ajustar a nueva línea */
-    
+
     /* Alineación horizontal (eje principal) */
     justify-content: flex-start;   /* ← */
     justify-content: flex-end;     /* → */
@@ -439,14 +467,14 @@ z-index: -1;  /* Detrás */
     justify-content: space-between; /* Espacio entre elementos */
     justify-content: space-around;  /* Espacio alrededor */
     justify-content: space-evenly;  /* Espacio uniforme */
-    
+
     /* Alineación vertical (eje cruzado) */
     align-items: flex-start;  /* Arriba */
     align-items: flex-end;    /* Abajo */
     align-items: center;      /* Centro */
     align-items: stretch;     /* Estirar (por defecto) */
     align-items: baseline;    /* Línea base del texto */
-    
+
     /* Espacio entre elementos */
     gap: 20px;
     gap: 10px 20px;  /* vertical horizontal */
@@ -456,24 +484,25 @@ z-index: -1;  /* Detrás */
 .item {
     /* Orden */
     order: 1;
-    
+
     /* Crecimiento */
     flex-grow: 1;    /* Crecer para llenar espacio */
-    
+
     /* Encogimiento */
     flex-shrink: 1;  /* Encogerse si es necesario */
-    
+
     /* Base */
     flex-basis: 200px;
-    
+
     /* Atajo */
     flex: 1;         /* grow shrink basis */
     flex: 0 0 200px; /* No crece, no encoge, 200px base */
-    
+
     /* Alineación individual */
     align-self: flex-start;
     align-self: center;
 }
+
 ```
 
 ---
@@ -484,23 +513,23 @@ z-index: -1;  /* Detrás */
 /* Contenedor grid */
 .container {
     display: grid;
-    
+
     /* Columnas */
     grid-template-columns: 200px 200px 200px;  /* 3 columnas fijas */
     grid-template-columns: 1fr 1fr 1fr;        /* 3 columnas iguales */
     grid-template-columns: 1fr 2fr 1fr;        /* Columna central doble */
     grid-template-columns: repeat(3, 1fr);     /* 3 columnas iguales */
     grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); /* Responsivo */
-    
+
     /* Filas */
     grid-template-rows: 100px 200px;
     grid-template-rows: repeat(3, 100px);
-    
+
     /* Espacio entre elementos */
     gap: 20px;
     gap: 10px 20px;     /* vertical horizontal */
     grid-gap: 20px;     /* Sintaxis antigua */
-    
+
     /* Alineación */
     justify-items: start | end | center | stretch;
     align-items: start | end | center | stretch;
@@ -514,7 +543,7 @@ z-index: -1;  /* Detrás */
     grid-column: 1 / 3;      /* De columna 1 a 3 */
     grid-column: span 2;     /* Ocupa 2 columnas */
     grid-row: 1 / 3;         /* De fila 1 a 3 */
-    
+
     /* Atajo */
     grid-area: 1 / 1 / 3 / 3; /* row-start / col-start / row-end / col-end */
 }
@@ -531,6 +560,7 @@ z-index: -1;  /* Detrás */
 .sidebar { grid-area: sidebar; }
 .main { grid-area: main; }
 .footer { grid-area: footer; }
+
 ```
 
 ---
@@ -594,6 +624,7 @@ text-indent: 20px;     /* Sangría */
 white-space: nowrap;   /* No saltar línea */
 text-overflow: ellipsis; /* ... cuando se corta */
 overflow: hidden;      /* Ocultar overflow */
+
 ```
 
 ### Google Fonts
@@ -601,6 +632,7 @@ overflow: hidden;      /* Ocultar overflow */
 ```html
 <!-- En el HTML -->
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
 ```
 
 ```css
@@ -608,6 +640,7 @@ overflow: hidden;      /* Ocultar overflow */
 body {
     font-family: 'Roboto', sans-serif;
 }
+
 ```
 
 ---
@@ -651,6 +684,7 @@ background: linear-gradient(to right, red, blue);
 background: linear-gradient(45deg, red, yellow, green);
 background: linear-gradient(to bottom, rgba(0,0,0,0), rgba(0,0,0,0.8));
 background: radial-gradient(circle, red, blue);
+
 ```
 
 ---
@@ -663,7 +697,7 @@ background: radial-gradient(circle, red, blue);
 .elemento {
     transition: all 0.3s ease;
     transition: width 0.5s, height 0.5s;
-    
+
     /* Propiedades detalladas */
     transition-property: all;
     transition-duration: 0.3s;
@@ -680,6 +714,7 @@ button {
 button:hover {
     background: darkblue;
 }
+
 ```
 
 ### Animaciones
@@ -711,7 +746,7 @@ button:hover {
 /* Usar animación */
 .elemento {
     animation: deslizar 2s ease infinite;
-    
+
     /* Propiedades detalladas */
     animation-name: deslizar;
     animation-duration: 2s;
@@ -722,6 +757,7 @@ button:hover {
     animation-fill-mode: forwards; /* Mantener estado final */
     animation-play-state: running; /* running o paused */
 }
+
 ```
 
 ---
@@ -756,6 +792,7 @@ transform: rotate(45deg) scale(1.5) translate(50px, 0);
 transform-origin: center;     /* Por defecto */
 transform-origin: top left;
 transform-origin: 50% 50%;
+
 ```
 
 ---
@@ -815,6 +852,7 @@ transform-origin: 50% 50%;
         color: white;
     }
 }
+
 ```
 
 ### Unidades responsivas
@@ -832,6 +870,7 @@ width: clamp(300px, 50%, 800px);
 /* Min y Max */
 width: min(90%, 1200px);
 width: max(300px, 50%);
+
 ```
 
 ---
@@ -848,12 +887,13 @@ box-shadow: 0 0 20px rgba(0,0,0,0.5);
 box-shadow: inset 0 0 10px rgba(0,0,0,0.3); /* Interna */
 
 /* Múltiples sombras */
-box-shadow: 
+box-shadow:
     0 2px 4px rgba(0,0,0,0.2),
     0 8px 16px rgba(0,0,0,0.1);
 
 /* Sombra de texto */
 text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+
 ```
 
 ### Filtros
@@ -889,6 +929,7 @@ filter: hue-rotate(90deg);
 
 /* Combinar filtros */
 filter: blur(3px) brightness(1.2) contrast(1.1);
+
 ```
 
 ### Bordes redondeados
@@ -904,6 +945,7 @@ border-top-left-radius: 10px;
 border-top-right-radius: 20px;
 border-bottom-right-radius: 30px;
 border-bottom-left-radius: 40px;
+
 ```
 
 ---
@@ -927,6 +969,7 @@ p { color: black; }
 
 /* 5. !important (gana a todo, evitar) */
 p { color: purple !important; }
+
 ```
 
 ### Ejemplos de especificidad
@@ -946,6 +989,7 @@ div.container #principal { }
 
 /* 21 puntos (1 + 10 + 10) */
 p.texto.destacado { }
+
 ```
 
 ---
@@ -962,6 +1006,7 @@ overflow: auto;      /* Scroll solo si es necesario */
 
 overflow-x: hidden;  /* Solo horizontal */
 overflow-y: scroll;  /* Solo vertical */
+
 ```
 
 ### Cursor
@@ -976,6 +1021,7 @@ cursor: not-allowed;
 cursor: help;
 cursor: grab;
 cursor: url('cursor.png'), auto; /* Cursor personalizado */
+
 ```
 
 ### Visibilidad
@@ -985,6 +1031,7 @@ visibility: visible;
 visibility: hidden;  /* Oculto pero ocupa espacio */
 
 display: none;       /* Oculto y no ocupa espacio */
+
 ```
 
 ### Listas
@@ -1003,6 +1050,7 @@ list-style-image: url('icono.png');
 
 /* Atajo */
 list-style: none;
+
 ```
 
 ### Object-fit (para imágenes)
@@ -1017,6 +1065,7 @@ img {
     object-fit: none;       /* Tamaño original */
     object-fit: scale-down; /* Más pequeño de contain o none */
 }
+
 ```
 
 ---
@@ -1057,6 +1106,7 @@ body {
     background: var(--color-fondo);
     color: var(--color-texto);
 }
+
 ```
 
 ---
@@ -1082,6 +1132,7 @@ body {
 .div1 { }
 .texto { }
 .azul { }
+
 ```
 
 ### Organización del código
@@ -1118,6 +1169,7 @@ body {
 
 /* 7. Media queries al final */
 @media (min-width: 768px) { }
+
 ```
 
 ### Consejos generales
@@ -1150,6 +1202,7 @@ div.container > div.row > div.col > p.text { } /* Mal */
 /* ❌ Evitar IDs en CSS (usar clases) */
 #header { }  /* Mal */
 .header { }  /* Mejor */
+
 ```
 
 ---
@@ -1185,6 +1238,7 @@ a {
 ul {
     list-style: none;
 }
+
 ```
 
 ### Centrar elementos
@@ -1216,6 +1270,7 @@ ul {
     left: 50%;
     transform: translate(-50%, -50%);
 }
+
 ```
 
 ### Card component
@@ -1243,6 +1298,7 @@ ul {
     color: #666;
     line-height: 1.6;
 }
+
 ```
 
 ### Button styles
@@ -1286,6 +1342,7 @@ ul {
     background: #3498db;
     color: white;
 }
+
 ```
 
 ### Navbar responsivo
@@ -1327,11 +1384,12 @@ ul {
         background: #333;
         transition: left 0.3s;
     }
-    
+
     .nav-menu.active {
         left: 0;
     }
 }
+
 ```
 
 ### Grid responsivo
@@ -1361,6 +1419,7 @@ ul {
         grid-template-columns: repeat(3, 1fr);
     }
 }
+
 ```
 
 ### Overlay oscuro
@@ -1386,6 +1445,7 @@ ul {
     max-width: 500px;
     width: 90%;
 }
+
 ```
 
 ### Skeleton loader
@@ -1423,6 +1483,7 @@ ul {
     border-radius: 4px;
     margin-bottom: 15px;
 }
+
 ```
 
 ---
@@ -1453,6 +1514,7 @@ ul {
     z-index: 999;
     background: yellow;
 }
+
 ```
 
 ### DevTools
@@ -1465,6 +1527,7 @@ ul {
 5. Ver cascada de estilos aplicados
 6. Simular diferentes tamaños de pantalla
 7. Throttle para probar animaciones
+
 ```
 
 ---
@@ -1484,6 +1547,7 @@ ul {
         display: flex;
     }
 }
+
 ```
 
 ### CSS Nesting (próximamente)
@@ -1493,15 +1557,16 @@ ul {
 .card {
     background: white;
     padding: 20px;
-    
+
     &__title {
         font-size: 1.5rem;
     }
-    
+
     &:hover {
         background: #f0f0f0;
     }
 }
+
 ```
 
 ### Aspect Ratio
@@ -1515,6 +1580,7 @@ ul {
 .cuadrado {
     aspect-ratio: 1 / 1;
 }
+
 ```
 
 ### Gap (funciona fuera de Grid/Flex)
@@ -1525,6 +1591,7 @@ ul {
     display: block;
     gap: 20px;
 }
+
 ```
 
 ---
@@ -1534,7 +1601,7 @@ ul {
 ### CSS Frameworks populares
 
 | Framework | Características |
-|-----------|----------------|
+| --- | --- |
 | **Tailwind CSS** 🎨 | Utility-first, altamente personalizable |
 | **Bootstrap** 📘 | Componentes listos, grid system |
 | **Bulma** 🎯 | Moderno, solo CSS, sin JavaScript |
@@ -1544,7 +1611,7 @@ ul {
 ### Preprocesadores
 
 | Preprocesador | Características |
-|---------------|----------------|
+| --- | --- |
 | **Sass/SCSS** 💎 | Variables, nesting, mixins, funciones |
 | **Less** 🔷 | Similar a Sass, menor uso |
 | **Stylus** 🎨 | Sintaxis flexible, menos popular |
@@ -1559,11 +1626,11 @@ $espaciado: 20px;
 // Nesting
 .card {
     padding: $espaciado;
-    
+
     &__title {
         color: $color-primario;
     }
-    
+
     &:hover {
         transform: scale(1.05);
     }
@@ -1588,6 +1655,7 @@ $espaciado: 20px;
 .elemento {
     font-size: calcular-rem(24); // 1.5rem
 }
+
 ```
 
 ---
@@ -1667,6 +1735,7 @@ div {
     align-items: center;
     height: 100vh;
 }
+
 ```
 
 ### Margin collapse
@@ -1687,6 +1756,7 @@ div {
     flex-direction: column;
     gap: 20px;
 }
+
 ```
 
 ### Z-index no funciona
@@ -1702,6 +1772,7 @@ div {
     position: relative; /* o absolute, fixed, sticky */
     z-index: 999;
 }
+
 ```
 
 ### Imagen desborda contenedor
@@ -1717,6 +1788,7 @@ img {
     max-width: 100%;
     height: auto;
 }
+
 ```
 
 ### Texto no se corta con ellipsis
@@ -1734,6 +1806,7 @@ img {
     text-overflow: ellipsis;
     white-space: nowrap;
 }
+
 ```
 
 ---
@@ -1802,6 +1875,7 @@ body {
         display: none;
     }
 }
+
 ```
 
 ---
@@ -1810,10 +1884,13 @@ body {
 
 Has llegado al final de esta guía completa de CSS. Recuerda:
 
-> 💡 **La práctica hace al maestro:** CSS se aprende mejor haciendo proyectos reales. No tengas miedo de experimentar y romper cosas. Los DevTools del navegador son tu mejor amigo.
+> 💡 La práctica hace al maestro: CSS se aprende mejor haciendo proyectos reales. No tengas miedo de experimentar y romper cosas. Los DevTools del navegador son tu mejor amigo.
+> 
 
-> 🚀 **Mantente actualizado:** CSS evoluciona constantemente. Sigue blogs, tutoriales y experimenta con nuevas características.
+> 🚀 Mantente actualizado: CSS evoluciona constantemente. Sigue blogs, tutoriales y experimenta con nuevas características.
+> 
 
-> 🎨 **El diseño importa:** Un buen CSS no solo hace que las cosas se vean bien, sino que también mejora la experiencia del usuario y la accesibilidad.
+> 🎨 El diseño importa: Un buen CSS no solo hace que las cosas se vean bien, sino que también mejora la experiencia del usuario y la accesibilidad.
+> 
 
 ¡Ahora ve y crea cosas increíbles! 🎨✨

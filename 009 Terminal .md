@@ -1,3 +1,7 @@
+# Terminal
+
+Última edición: 23 de enero de 2026 17:01
+
 # 💻 Guía Completa de Terminal/Consola
 
 ## 📖 ¿Qué es la Terminal?
@@ -21,38 +25,46 @@ La **terminal** (también llamada consola, shell o línea de comandos) es una in
 
 ## 🎯 Conceptos Fundamentales
 
-> **Terminal/Consola**
-> La aplicación que ejecuta el shell (ej: Terminal en Mac, Command Prompt en Windows)
+> Terminal/Consola
+La aplicación que ejecuta el shell (ej: Terminal en Mac, Command Prompt en Windows)
+> 
 
-> **Shell**
-> El intérprete de comandos (Bash, Zsh, PowerShell, etc.)
+> Shell
+El intérprete de comandos (Bash, Zsh, PowerShell, etc.)
+> 
 
-> **Directorio (Carpeta)**
-> Un contenedor de archivos y otros directorios
+> Directorio (Carpeta)
+Un contenedor de archivos y otros directorios
+> 
 
-> **Ruta (Path)**
-> La ubicación de un archivo o directorio en el sistema
+> Ruta (Path)
+La ubicación de un archivo o directorio en el sistema
+> 
 
-> **Directorio de trabajo actual**
-> La carpeta en la que te encuentras actualmente
+> Directorio de trabajo actual
+La carpeta en la que te encuentras actualmente
+> 
 
-> **Comando**
-> Una instrucción que le das al sistema operativo
+> Comando
+Una instrucción que le das al sistema operativo
+> 
 
-> **Argumentos y flags**
-> Parámetros que modifican el comportamiento de un comando
+> Argumentos y flags
+Parámetros que modifican el comportamiento de un comando
+> 
 
 ---
 
 ## 🖥️ Tipos de Terminal
 
 | Sistema | Terminal por defecto | Shell común |
-|---------|---------------------|-------------|
+| --- | --- | --- |
 | **macOS** 🍎 | Terminal.app | Zsh (antes Bash) |
 | **Linux** 🐧 | GNOME Terminal, Konsole | Bash |
 | **Windows** 🪟 | Command Prompt, PowerShell | CMD, PowerShell |
 
-> 💡 **Recomendación para Windows:** Instala **Windows Terminal** desde la Microsoft Store para una mejor experiencia, o usa **Git Bash** o **WSL** (Windows Subsystem for Linux)
+> 💡 Recomendación para Windows: Instala Windows Terminal desde la Microsoft Store para una mejor experiencia, o usa Git Bash o WSL (Windows Subsystem for Linux)
+> 
 
 ---
 
@@ -73,6 +85,7 @@ ls -lh               # Tamaños legibles (KB, MB, GB)
 # En Windows (CMD)
 dir                  # Listar contenido
 cd                   # Ver ruta actual
+
 ```
 
 ### Moverse entre directorios
@@ -89,6 +102,7 @@ cd /ruta/completa            # Ir a ruta absoluta
 # Ejemplos prácticos
 cd Documents/proyectos        # Navegar a subcarpeta
 cd ~/Desktop                  # Ir al escritorio
+
 ```
 
 ---
@@ -109,6 +123,7 @@ touch archivo1.txt archivo2.txt     # Múltiples archivos
 # En Windows (CMD)
 mkdir nombre-carpeta
 type nul > archivo.txt
+
 ```
 
 ### Copiar y mover
@@ -127,6 +142,7 @@ mv nombre-viejo.txt nombre-nuevo.txt # Renombrar
 copy origen.txt destino.txt
 move archivo.txt destino\
 ren nombre-viejo.txt nombre-nuevo.txt
+
 ```
 
 ### Eliminar
@@ -144,9 +160,11 @@ rm -rf carpeta/                      # Forzar eliminación sin preguntar
 # En Windows (CMD)
 del archivo.txt
 rmdir /s carpeta
+
 ```
 
-> ⚠️ **CUIDADO:** Los archivos eliminados con `rm` NO van a la papelera, se borran permanentemente
+> ⚠️ CUIDADO: Los archivos eliminados con rm NO van a la papelera, se borran permanentemente
+> 
 
 ---
 
@@ -175,6 +193,7 @@ code archivo.txt                     # Abrir en VS Code
 # En Windows (CMD)
 type archivo.txt
 notepad archivo.txt
+
 ```
 
 ---
@@ -194,6 +213,7 @@ find . -mtime -7                     # Modificados últimos 7 días
 
 # En Windows (CMD)
 dir /s archivo.txt
+
 ```
 
 ### Buscar contenido en archivos
@@ -207,6 +227,7 @@ grep -n "texto" archivo.txt          # Mostrar número de línea
 
 # Buscar con expresiones regulares
 grep -E "patrón|otro" archivo.txt
+
 ```
 
 ---
@@ -233,6 +254,7 @@ hostname
 echo %username%
 date
 time
+
 ```
 
 ### Procesos
@@ -252,6 +274,7 @@ killall nombre-proceso      # Matar por nombre
 # En Windows (CMD/PowerShell)
 tasklist
 taskkill /PID 1234 /F
+
 ```
 
 ---
@@ -275,6 +298,7 @@ wget https://ejemplo.com/archivo.zip
 # Conectarse por SSH
 ssh usuario@servidor.com
 ssh -p 2222 usuario@ip      # Puerto específico
+
 ```
 
 ---
@@ -297,12 +321,13 @@ chown -R usuario carpeta/
 # Ejecutar como superusuario
 sudo comando                # Ejecutar con permisos de root
 sudo su                     # Cambiar a usuario root
+
 ```
 
 ### Explicación de permisos
 
 | Número | Permisos | Significado |
-|--------|----------|-------------|
+| --- | --- | --- |
 | **7** | rwx | Lectura, escritura, ejecución |
 | **6** | rw- | Lectura y escritura |
 | **5** | r-x | Lectura y ejecución |
@@ -315,7 +340,7 @@ sudo su                     # Cambiar a usuario root
 ### Atajos de teclado
 
 | Atajo | Función |
-|-------|---------|
+| --- | --- |
 | **Ctrl + C** | Cancelar comando actual |
 | **Ctrl + D** | Cerrar terminal/logout |
 | **Ctrl + L** | Limpiar pantalla |
@@ -347,6 +372,7 @@ comando &                    # Ejecutar en background
 # Variables de entorno
 echo $HOME                   # Ver variable
 export MI_VAR="valor"        # Crear variable
+
 ```
 
 ---
@@ -364,6 +390,7 @@ brew install nombre-paquete
 brew update                  # Actualizar Homebrew
 brew upgrade                 # Actualizar paquetes
 brew list                    # Ver paquetes instalados
+
 ```
 
 ### Linux (APT - Ubuntu/Debian)
@@ -374,6 +401,7 @@ sudo apt upgrade             # Actualizar paquetes instalados
 sudo apt install paquete     # Instalar paquete
 sudo apt remove paquete      # Desinstalar
 sudo apt search nombre       # Buscar paquete
+
 ```
 
 ### Windows (Chocolatey/Winget)
@@ -386,6 +414,7 @@ choco upgrade all
 # Winget (incluido en Windows 10/11)
 winget install nombre-paquete
 winget upgrade --all
+
 ```
 
 ---
@@ -422,6 +451,7 @@ alias gs='git status'
 # Ver manual de un comando
 man ls                       # Manual completo
 comando --help               # Ayuda rápida
+
 ```
 
 ---
@@ -429,7 +459,7 @@ comando --help               # Ayuda rápida
 ## 🎯 Comandos Esenciales Rápidos
 
 | Comando | Descripción |
-|---------|-------------|
+| --- | --- |
 | `pwd` | Ver directorio actual |
 | `ls` / `dir` | Listar archivos |
 | `cd` | Cambiar directorio |
@@ -464,13 +494,17 @@ comando --help               # Ayuda rápida
 
 ## 🎓 Consejos para Principiantes
 
-> 💡 **No tengas miedo de experimentar:** La terminal puede parecer intimidante al principio, pero con práctica se vuelve natural. Empieza con comandos básicos y ve avanzando gradualmente.
+> 💡 No tengas miedo de experimentar: La terminal puede parecer intimidante al principio, pero con práctica se vuelve natural. Empieza con comandos básicos y ve avanzando gradualmente.
+> 
 
-> 🛡️ **Haz copias de seguridad:** Antes de probar comandos nuevos en archivos importantes, haz una copia.
+> 🛡️ Haz copias de seguridad: Antes de probar comandos nuevos en archivos importantes, haz una copia.
+> 
 
-> 📚 **Usa `--help`:** Casi todos los comandos tienen una opción `--help` que muestra información útil.
+> 📚 Usa --help: Casi todos los comandos tienen una opción --help que muestra información útil.
+> 
 
-> 🔍 **Google es tu amigo:** Si algo no funciona, busca el error. Probablemente alguien más ya lo solucionó.
+> 🔍 Google es tu amigo: Si algo no funciona, busca el error. Probablemente alguien más ya lo solucionó.
+> 
 
 ---
 
@@ -497,6 +531,7 @@ kill -9 PID                  # Forzar cierre
 
 # ¿Permisos denegados?
 sudo !!                      # Repetir último comando con sudo
+
 ```
 
 ---

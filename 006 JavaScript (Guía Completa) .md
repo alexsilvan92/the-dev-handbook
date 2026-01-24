@@ -1,3 +1,7 @@
+# JavaScript (Guía Completa)
+
+Última edición: 9 de noviembre de 2025 1:49
+
 # ⚡ Guía Completa de JavaScript
 
 ## 📖 ¿Qué es JavaScript?
@@ -21,26 +25,33 @@
 
 ## 🎯 Conceptos Fundamentales
 
-> **Variable**
-> Contenedor que almacena un valor que puede cambiar
+> Variable
+Contenedor que almacena un valor que puede cambiar
+> 
 
-> **Función**
-> Bloque de código reutilizable que realiza una tarea específica
+> Función
+Bloque de código reutilizable que realiza una tarea específica
+> 
 
-> **Objeto**
-> Colección de propiedades (pares clave-valor)
+> Objeto
+Colección de propiedades (pares clave-valor)
+> 
 
-> **Array**
-> Lista ordenada de elementos
+> Array
+Lista ordenada de elementos
+> 
 
-> **Callback**
-> Función que se pasa como argumento a otra función
+> Callback
+Función que se pasa como argumento a otra función
+> 
 
-> **Promesa**
-> Objeto que representa el resultado de una operación asíncrona
+> Promesa
+Objeto que representa el resultado de una operación asíncrona
+> 
 
-> **DOM**
-> Document Object Model - Representación de la estructura HTML
+> DOM
+Document Object Model - Representación de la estructura HTML
+> 
 
 ---
 
@@ -48,7 +59,7 @@
 
 ### Declaración de variables
 
-```javascript
+```jsx
 // let - variable que puede cambiar
 let nombre = "Juan";
 let edad = 25;
@@ -59,11 +70,12 @@ const URL = "https://api.ejemplo.com";
 
 // var - forma antigua (evitar)
 var antiguaVariable = "no usar";
+
 ```
 
 ### Tipos de datos primitivos
 
-```javascript
+```jsx
 // String (texto)
 let texto = "Hola mundo";
 let texto2 = 'Con comillas simples';
@@ -89,11 +101,12 @@ let simbolo = Symbol('descripcion');
 
 // BigInt (números muy grandes)
 let numeroGrande = 9007199254740991n;
+
 ```
 
 ### Verificar tipos
 
-```javascript
+```jsx
 typeof "texto"        // "string"
 typeof 42            // "number"
 typeof true          // "boolean"
@@ -104,6 +117,7 @@ typeof {}            // "object"
 
 // Verificar si es array
 Array.isArray([])    // true
+
 ```
 
 ---
@@ -112,7 +126,7 @@ Array.isArray([])    // true
 
 ### Operadores aritméticos
 
-```javascript
+```jsx
 let suma = 5 + 3;           // 8
 let resta = 10 - 4;         // 6
 let multiplicacion = 6 * 7; // 42
@@ -124,11 +138,12 @@ let potencia = 2 ** 3;      // 8 (2³)
 let x = 5;
 x++;                        // x = 6
 x--;                        // x = 5
+
 ```
 
 ### Operadores de comparación
 
-```javascript
+```jsx
 5 == "5"        // true (igualdad débil)
 5 === "5"       // false (igualdad estricta)
 5 != "5"        // false
@@ -137,11 +152,12 @@ x--;                        // x = 5
 5 < 3           // false
 5 >= 5          // true
 5 <= 4          // false
+
 ```
 
 ### Operadores lógicos
 
-```javascript
+```jsx
 true && false   // false (AND)
 true || false   // true (OR)
 !true           // false (NOT)
@@ -149,15 +165,17 @@ true || false   // true (OR)
 // Ejemplos prácticos
 edad >= 18 && tieneLicencia  // Ambos deben ser true
 esAdmin || esModerador       // Al menos uno true
+
 ```
 
 ### Operador ternario
 
-```javascript
+```jsx
 let resultado = condicion ? valorSiTrue : valorSiFalse;
 
 // Ejemplo
 let mensaje = edad >= 18 ? "Mayor de edad" : "Menor de edad";
+
 ```
 
 ---
@@ -166,7 +184,7 @@ let mensaje = edad >= 18 ? "Mayor de edad" : "Menor de edad";
 
 ### Condicionales
 
-```javascript
+```jsx
 // if...else
 if (edad >= 18) {
     console.log("Eres mayor de edad");
@@ -187,11 +205,12 @@ switch (dia) {
     default:
         console.log("Otro día");
 }
+
 ```
 
 ### Bucles
 
-```javascript
+```jsx
 // for
 for (let i = 0; i < 5; i++) {
     console.log(i); // 0, 1, 2, 3, 4
@@ -221,11 +240,12 @@ const persona = { nombre: "Ana", edad: 25 };
 for (const key in persona) {
     console.log(key, persona[key]);
 }
+
 ```
 
 ### Control de bucles
 
-```javascript
+```jsx
 // break - salir del bucle
 for (let i = 0; i < 10; i++) {
     if (i === 5) break;
@@ -237,6 +257,7 @@ for (let i = 0; i < 5; i++) {
     if (i === 2) continue;
     console.log(i); // 0, 1, 3, 4
 }
+
 ```
 
 ---
@@ -245,7 +266,7 @@ for (let i = 0; i < 5; i++) {
 
 ### Declaración de funciones
 
-```javascript
+```jsx
 // Función tradicional
 function saludar(nombre) {
     return `Hola, ${nombre}!`;
@@ -267,11 +288,12 @@ const calcular = (a, b) => {
 
 // Arrow function sin parámetros
 const obtenerFecha = () => new Date();
+
 ```
 
 ### Parámetros
 
-```javascript
+```jsx
 // Parámetros por defecto
 function saludar(nombre = "Invitado") {
     return `Hola, ${nombre}`;
@@ -287,11 +309,12 @@ sumar(1, 2, 3, 4); // 10
 function imprimirPersona({ nombre, edad }) {
     console.log(`${nombre} tiene ${edad} años`);
 }
+
 ```
 
 ### Callbacks
 
-```javascript
+```jsx
 function procesarUsuario(usuario, callback) {
     console.log(`Procesando ${usuario}`);
     callback();
@@ -303,6 +326,7 @@ procesarUsuario("Ana", function() {
 
 // Con arrow function
 procesarUsuario("Luis", () => console.log("Completado"));
+
 ```
 
 ---
@@ -311,7 +335,7 @@ procesarUsuario("Luis", () => console.log("Completado"));
 
 ### Crear y acceder
 
-```javascript
+```jsx
 // Crear arrays
 const numeros = [1, 2, 3, 4, 5];
 const mixto = [1, "texto", true, null];
@@ -320,11 +344,12 @@ const vacio = [];
 // Acceder a elementos
 numeros[0];           // 1 (primer elemento)
 numeros[numeros.length - 1]; // 5 (último elemento)
+
 ```
 
 ### Métodos básicos
 
-```javascript
+```jsx
 // Añadir elementos
 numeros.push(6);           // Añadir al final
 numeros.unshift(0);        // Añadir al inicio
@@ -339,11 +364,12 @@ numeros.includes(3);       // true si contiene 3
 numeros.indexOf(3);        // Índice de 3 (-1 si no existe)
 numeros.reverse();         // Invertir orden
 numeros.sort();            // Ordenar
+
 ```
 
 ### Métodos de iteración
 
-```javascript
+```jsx
 const numeros = [1, 2, 3, 4, 5];
 
 // forEach - ejecutar función para cada elemento
@@ -366,11 +392,12 @@ const hayPares = numeros.some(num => num % 2 === 0); // true
 
 // every - todos cumplen condición
 const todosPares = numeros.every(num => num % 2 === 0); // false
+
 ```
 
 ### Métodos modernos
 
-```javascript
+```jsx
 // slice - extraer porción
 const porcion = numeros.slice(1, 3); // [2, 3]
 
@@ -387,6 +414,7 @@ const texto = numeros.join(", "); // "1, 2, 3, 4, 5"
 // Spread operator
 const copia = [...numeros];
 const combinado = [...arr1, ...arr2];
+
 ```
 
 ---
@@ -395,7 +423,7 @@ const combinado = [...arr1, ...arr2];
 
 ### Crear y acceder
 
-```javascript
+```jsx
 // Crear objeto
 const persona = {
     nombre: "Ana",
@@ -419,11 +447,12 @@ persona.profesion = "Desarrolladora";
 
 // Eliminar propiedades
 delete persona.ciudad;
+
 ```
 
 ### Métodos de objetos
 
-```javascript
+```jsx
 // Object.keys - array de claves
 Object.keys(persona);     // ["nombre", "edad", "ciudad"]
 
@@ -439,11 +468,12 @@ const copia = Object.assign({}, persona);
 // Spread operator
 const copia2 = { ...persona };
 const combinado = { ...obj1, ...obj2 };
+
 ```
 
 ### Destructuring
 
-```javascript
+```jsx
 // Destructuring de objetos
 const { nombre, edad } = persona;
 console.log(nombre); // "Ana"
@@ -457,11 +487,12 @@ const { pais = "España" } = persona;
 // Destructuring de arrays
 const [primero, segundo, ...resto] = [1, 2, 3, 4, 5];
 // primero = 1, segundo = 2, resto = [3, 4, 5]
+
 ```
 
 ### Métodos abreviados
 
-```javascript
+```jsx
 // Método abreviado
 const persona = {
     nombre: "Ana",
@@ -474,6 +505,7 @@ const persona = {
 const nombre = "Luis";
 const edad = 30;
 const usuario = { nombre, edad }; // { nombre: "Luis", edad: 30 }
+
 ```
 
 ---
@@ -482,7 +514,7 @@ const usuario = { nombre, edad }; // { nombre: "Luis", edad: 30 }
 
 ### Métodos básicos
 
-```javascript
+```jsx
 const texto = "Hola Mundo";
 
 // Longitud
@@ -521,11 +553,12 @@ texto.split(" ");              // ["Hola", "Mundo"]
 // Rellenar
 "5".padStart(3, "0");          // "005"
 "5".padEnd(3, "0");            // "500"
+
 ```
 
 ### Template literals
 
-```javascript
+```jsx
 const nombre = "Ana";
 const edad = 25;
 
@@ -541,6 +574,7 @@ const parrafo = `
 
 // Expresiones
 const resultado = `La suma es ${5 + 3}`;
+
 ```
 
 ---
@@ -549,7 +583,7 @@ const resultado = `La suma es ${5 + 3}`;
 
 ### Callbacks
 
-```javascript
+```jsx
 function obtenerDatos(callback) {
     setTimeout(() => {
         callback("Datos recibidos");
@@ -559,11 +593,12 @@ function obtenerDatos(callback) {
 obtenerDatos((datos) => {
     console.log(datos);
 });
+
 ```
 
 ### Promesas
 
-```javascript
+```jsx
 // Crear promesa
 const promesa = new Promise((resolve, reject) => {
     const exito = true;
@@ -585,11 +620,12 @@ fetch("https://api.ejemplo.com/datos")
     .then(response => response.json())
     .then(data => console.log(data))
     .catch(error => console.error(error));
+
 ```
 
 ### Async/Await
 
-```javascript
+```jsx
 // Función asíncrona
 async function obtenerUsuario() {
     try {
@@ -612,6 +648,7 @@ async function obtenerMultiple() {
     ]);
     return { usuarios, posts };
 }
+
 ```
 
 ---
@@ -620,7 +657,7 @@ async function obtenerMultiple() {
 
 ### Seleccionar elementos
 
-```javascript
+```jsx
 // Por ID
 const elemento = document.getElementById("miId");
 
@@ -633,11 +670,12 @@ const parrafos = document.getElementsByTagName("p");
 // Query selector (recomendado)
 const primero = document.querySelector(".clase");
 const todos = document.querySelectorAll(".clase");
+
 ```
 
 ### Manipular elementos
 
-```javascript
+```jsx
 // Cambiar contenido
 elemento.textContent = "Nuevo texto";
 elemento.innerHTML = "<strong>HTML</strong>";
@@ -656,11 +694,12 @@ elemento.classList.contains("clase");
 elemento.getAttribute("href");
 elemento.setAttribute("href", "https://ejemplo.com");
 elemento.removeAttribute("disabled");
+
 ```
 
 ### Crear y eliminar elementos
 
-```javascript
+```jsx
 // Crear elemento
 const div = document.createElement("div");
 div.textContent = "Nuevo div";
@@ -673,11 +712,12 @@ elemento.insertBefore(nuevoElemento, elementoReferencia);
 // Eliminar elemento
 elemento.remove();
 padre.removeChild(hijo);
+
 ```
 
 ### Eventos
 
-```javascript
+```jsx
 // addEventListener
 boton.addEventListener("click", function() {
     console.log("Click!");
@@ -712,6 +752,7 @@ form.addEventListener("submit", (e) => {
     e.preventDefault();
     // Tu código
 });
+
 ```
 
 ---
@@ -720,7 +761,7 @@ form.addEventListener("submit", (e) => {
 
 ### Let y Const
 
-```javascript
+```jsx
 // let - scope de bloque
 if (true) {
     let x = 10;
@@ -734,11 +775,12 @@ const PI = 3.14159;
 // Pero los objetos/arrays const pueden mutar
 const arr = [1, 2, 3];
 arr.push(4); // Válido
+
 ```
 
 ### Arrow Functions
 
-```javascript
+```jsx
 // Función tradicional
 function suma(a, b) {
     return a + b;
@@ -752,11 +794,12 @@ const doble = x => x * 2;
 
 // Sin parámetros
 const saludar = () => console.log("Hola");
+
 ```
 
 ### Destructuring
 
-```javascript
+```jsx
 // Arrays
 const [a, b, c] = [1, 2, 3];
 
@@ -767,11 +810,12 @@ const { nombre, edad } = persona;
 function imprimir({ nombre, edad }) {
     console.log(nombre, edad);
 }
+
 ```
 
 ### Spread y Rest
 
-```javascript
+```jsx
 // Spread - expandir elementos
 const arr1 = [1, 2, 3];
 const arr2 = [...arr1, 4, 5]; // [1, 2, 3, 4, 5]
@@ -783,11 +827,12 @@ const obj2 = { ...obj1, c: 3 }; // { a: 1, b: 2, c: 3 }
 function sumar(...numeros) {
     return numeros.reduce((a, b) => a + b, 0);
 }
+
 ```
 
 ### Template Literals
 
-```javascript
+```jsx
 const nombre = "Ana";
 const mensaje = `Hola, ${nombre}!`;
 
@@ -797,11 +842,12 @@ const html = `
         <p>${contenido}</p>
     </div>
 `;
+
 ```
 
 ### Módulos (Import/Export)
 
-```javascript
+```jsx
 // Exportar (archivo utils.js)
 export const PI = 3.14159;
 export function sumar(a, b) {
@@ -815,26 +861,29 @@ export default function multiplicar(a, b) {
 
 // Importar (en otro archivo)
 import multiplicar, { PI, sumar } from './utils.js';
+
 ```
 
 ### Optional Chaining
 
-```javascript
+```jsx
 // Sin optional chaining
 const ciudad = persona && persona.direccion && persona.direccion.ciudad;
 
 // Con optional chaining
 const ciudad = persona?.direccion?.ciudad;
+
 ```
 
 ### Nullish Coalescing
 
-```javascript
+```jsx
 // Valor por defecto solo si es null o undefined
 const valor = variable ?? "valor por defecto";
 
 // vs OR que considera falsy (0, "", false)
 const valor = variable || "valor por defecto";
+
 ```
 
 ---
@@ -843,7 +892,7 @@ const valor = variable || "valor por defecto";
 
 ### Nomenclatura
 
-```javascript
+```jsx
 // camelCase para variables y funciones
 const miVariable = "valor";
 function obtenerDatos() {}
@@ -863,11 +912,12 @@ const x = calcular();
 // ✅ Bien
 const fechaActual = new Date();
 const precioTotal = calcularPrecio();
+
 ```
 
 ### Buenas prácticas
 
-```javascript
+```jsx
 // ✅ Usa const por defecto, let solo si necesitas reasignar
 const edad = 25;
 let contador = 0;
@@ -910,6 +960,7 @@ if (!condicion1) return;
 if (!condicion2) return;
 if (!condicion3) return;
 // código
+
 ```
 
 ---
@@ -918,7 +969,7 @@ if (!condicion3) return;
 
 ### Console
 
-```javascript
+```jsx
 // Básico
 console.log("Mensaje");
 console.log(variable);
@@ -940,15 +991,17 @@ console.groupEnd();
 console.time("operacion");
 // código
 console.timeEnd("operacion"); // "operacion: 0.123ms"
+
 ```
 
 ### Debugger
 
-```javascript
+```jsx
 function calcular(x, y) {
     debugger; // El navegador pausará aquí
     return x + y;
 }
+
 ```
 
 ---
@@ -981,7 +1034,7 @@ Una vez domines JavaScript básico, explora:
 
 ## ⚡ Atajos de Código Útiles
 
-```javascript
+```jsx
 // Convertir a número
 +"42"                    // 42
 Number("42")             // 42
@@ -1013,6 +1066,7 @@ const numeros2 = [...Array(5)].map((_, i) => i + 1);
 
 // Objeto desde arrays
 const obj = Object.fromEntries([["a", 1], ["b", 2]]); // {a: 1, b: 2}
+
 ```
 
 ---
@@ -1036,7 +1090,7 @@ Para practicar JavaScript:
 
 ## 🆘 Errores Comunes
 
-```javascript
+```jsx
 // ❌ Olvidar return en arrow function
 const suma = (a, b) => { a + b }; // undefined
 // ✅
@@ -1075,4 +1129,5 @@ const obj = {
         console.log(this.nombre); // "Ana"
     }
 };
+
 ```
